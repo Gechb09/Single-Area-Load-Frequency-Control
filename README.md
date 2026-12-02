@@ -2,7 +2,7 @@
 
 A Simulink model of primary (droop) frequency control for a single-area power system, checked against the analytical steady-state result.
 
-![Scope output](images/scope.png)
+![Scope output](scope.png)
 
 ## Objective
 
@@ -10,7 +10,7 @@ Keep system frequency near nominal after a sudden load change. This project mode
 
 ## System model
 
-![Simulink block diagram](images/model.png)
+![Simulink block diagram](model.png)
 
 | Block | Transfer function | Parameter |
 |---|---|---|
