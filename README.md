@@ -6,7 +6,7 @@ A Simulink model of primary (droop) frequency control for a single-area power sy
 
 ## Objective
 
-Keep system frequency near nominal after a sudden load change. This project models the governor, turbine and power system, applies a step load disturbance, and verifies the simulated frequency deviation against theory.
+Keep system frequency near nominal after a sudden load change. This project models the governor, turbine, and power system, applies a step load disturbance, and verifies the simulated frequency deviation against theory.
 
 ## System model
 
