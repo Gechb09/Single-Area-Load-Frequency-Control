@@ -52,13 +52,6 @@ The simulation settles at about **-9.6 × 10⁻³ pu**, which matches.
 
 The frequency settles at a nonzero value because this model has only primary control. Droop action arrests the frequency drop, but only an integral (secondary/AGC) loop can return the deviation to zero. A larger droop gain 1/R reduces the steady-state error but makes the response more oscillatory.
 
-## Planned extensions
-
-- [ ] Add integral control (AGC) so Δf returns to 0
-- [ ] Compare R = 0.03, 0.05 and 0.08 on one plot
-- [ ] Tune a PI/PID controller
-- [ ] Add a generation rate constraint
-- [ ] Extend to two areas with a tie-line
 
 ## Repository contents
 
