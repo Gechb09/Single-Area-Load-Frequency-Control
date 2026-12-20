@@ -62,13 +62,6 @@ The frequency settles at a nonzero value because this model has only primary con
 │   ├── model.png
 │   └── scope.png
 └── README.md
-```
-
-## How to run
-
-1. Open `lfc_single_area.slx` in MATLAB/Simulink (note your version here).
-2. Set the stop time to 10 s.
-3. Run the model and open the scope.
 
 ## Author
 
